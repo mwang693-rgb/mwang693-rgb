@@ -9,7 +9,7 @@ I work on **language models, representation editing, activation steering, and ef
 ### Research & projects
 
 - **State-Aware Adaptation and Control of Language Models** — independent research on parameter/state interventions, LoRA, and KV-cache reuse. [Research notes](https://mwang693-rgb.github.io/research.html)
-- **[LLM from Scratch](https://github.com/mwang693-rgb/cs336-assignment1)** — Decoder-only Transformer, byte-level BPE tokenizer, and AdamW implemented from scratch (based on Stanford CS336); pretrained on TinyStories (~330M tokens, final validation loss 1.47).
+- **[LLM from Scratch](https://github.com/mwang693-rgb/llm-from-scratch)** — Decoder-only Transformer, byte-level BPE tokenizer, and AdamW implemented from scratch; pretrained on TinyStories (~330M tokens, final validation loss 1.47).
 - **Computer Organization Knowledge Graph** — undergraduate research design on educational-text processing, entity recognition, and domain ontologies.
 
 ### Tools
